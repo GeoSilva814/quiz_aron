@@ -1,59 +1,97 @@
 # Quiz Aron!
+Mini aplicação web interativa desenvolvida com **HTML, CSS e JavaScript**, que responde à pergunta:
 
-Mini aplicação web interativa em HTML, CSS e JavaScript que responde à pergunta: Qual música do álbum Too Close For Running, do aron!, combina com o seu mood hoje?
+*Qual música do álbum Too Close For Running, do aron!, combina com o seu mood hoje?*
 
-Um projeto minimalista de uma fã do artista e foi desenvolvido como um exercício prático de estudos em programação básica.
+Um projeto pessoal inspirado no trabalho do artista, desenvolvido como exercício prático de aprendizagem em programação e desenvolvimento web.
 
-✨ Funcionalidades
+## ✨ Funcionalidades
+
 - Questionário interativo com 12 perguntas.
-- Sistema de pontuação para relacionar as respostas às músicas.
-- Exibição da música recomendada e de sua descrição.
--Integração com player e links de plataformas de streaming.
+- Sistema de pontuação para relacionar as respostas às músicas do álbum.
+- Seleção dinâmica de resultados com base nas respostas do usuário.
+- Exibição da música recomendada, sua descrição e uma interpretação do mood.
+- Integração com player e links de plataformas de streaming.
+- Interface responsiva com animações e efeitos visuais.
 
+## 🚀 Demonstração
+
+Acesse a versão publicada e experimente o quiz diretamente pelo navegador:
+
+👉 **[Experimentar o Quiz Aron!](https://geosilva814.github.io/quiz_aron/)**
+
+Hospedado utilizando GitHub Pages.
 
 ## 📸 Prévia do projeto
 
-### Vizualização do Quiz
-![Prévia](images/Prévia.jpg)
+![Vizualização prévia do quiz](images/preview.jpg)
 
+## 🎬 Como funciona?
 
-Acesse a versão publicada do projeto e experimente o quiz diretamente pelo navegador (hospedado no GitHub Pages)!
-Link: https://geosilva814.github.io/quiz_aron/
+**1. Tela inicial**
 
+O usuário encontra a apresentação do projeto, conhece a proposta do quiz e inicia a experiência.
 
-## 🎬Como Funciona?
+**2. Questionário interativo**
 
-**Início**: O usuário entra na tela inicial , entende a proposta do quiz e inicia o fluxo sem distrações.
+O quiz apresenta 12 perguntas que exploram aspectos sensoriais e emocionais do cotidiano, como clima, texturas, memórias, sentimentos e intenções. Em vez de perguntas literais sobre as músicas, a proposta é relacionar as escolhas do usuário às atmosferas sonoras do álbum.
 
-**Raciocínio das 12 perguntas**: Cada pergunta explora camadas sensoriais e emocionais do cotidiano (clima, texturas, postura diante de sentimentos, memórias e intenções do dia) em vez de perguntas literais sobre a letra. A ideia é traduzir um mood em atmosfera sonora.
+**3. Sistema de pontuação**
 
-**Sistema de pontuação**: 
-Cada alternativa aponta para uma faixa do álbum. A cada clique, o **script.js** incrementa o contador correspondente no objeto de pontuações (scores). 
-Ao final das 12 respostas, o algoritmo percorre as pontuações acumuladas e seleciona a faixa com maior peso (com critério de desempate determinístico na varredura inicial, garantindo sempre um resultado).
+Cada alternativa está associada a uma faixa do álbum. A cada escolha, o JavaScript incrementa a pontuação correspondente no objeto de scores.
 
-**Tela de resultado**: Exibe a colagem visual da faixa vencedora, uma leitura do mood, o motivo do match e os botões de acesso rápido para Spotify, Apple Music e YouTube.
+Ao final das 12 perguntas, o algoritmo identifica a faixa com a maior pontuação. Em caso de empate entre as faixas com maior pontuação, uma delas é selecionada aleatoriamente.
 
+**4. Tela de resultado**
 
+A aplicação apresenta a faixa selecionada, uma interpretação do mood, o motivo da correspondência e links para acessar a música no Spotify, Apple Music e YouTube.
 
-## 📁Estrutura do Projeto
- 🔶index.html : Estrutura das telas (introdução, quiz e resultado).
- 
- 🔷style.css  : Estilos, animações, glassmorphism e media queries.
- 
- ♦️script.js  : Dados das 12 faixas, perguntas, pontuação e transição de telas.
+## 💻 Tecnologias utilizadas
 
-**HTML (index.html)**: Define a estrutura semântica e acessível das três etapas (introdução, quiz e resultado), sem depender de frameworks pesados.
+- **HTML5:** estruturação das telas e dos elementos da aplicação.
+- **CSS3:** estilização, layout responsivo, animações e efeitos glassmorphism.
+- **JavaScript:** lógica de pontuação, manipulação do DOM, interação com o usuário e atualização dos resultados.
 
-**CSS (style.css)**: Controla a identidade visual, variáveis/efeitos de vidro, animações sutis e adaptação responsiva entre celular, tablet e notebook.
+## 📁 Estrutura do projeto
 
-**JavaScript (script.js)**: Concentra os dados das faixas e perguntas, a manipulação do DOM, o cálculo de pontuação e a navegação entre telas com lógica clara de fundamentos web.
+```text
+quiz_aron/
+│
+├── images/
+│   └── ...
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
 
+- **index.html:** estrutura das telas de introdução, questionário e resultado.
+- **style.css:** estilos, identidade visual, animações e media queries.
+- **script.js:** dados das 12 faixas, perguntas, sistema de pontuação e transição entre telas.
+- **images/:** imagens e recursos visuais utilizados na aplicação.
 
-## 🖥️Como Executar
-**Opção 1.:** Acesse o link do teste anexado na seção "Prévia do Projeto"
+## 🖥️ Como executar
 
-**Opção 2:** Clone ou baixe os arquivos do repositório.
-Abra o index.html diretamente no navegador ou utilize um servidor local (como a extensão Live Server no VS Code).
+**Opção 1: Acessar online**
+
+Entre na demonstração publicada pelo GitHub Pages:
+
+(https://geosilva814.github.io/quiz_aron/)
+
+**Opção 2: Executar localmente**
+
+1. Clone ou baixe este repositório.
+2. Abra a pasta do projeto em seu computador.
+3. Abra o arquivo `index.html` diretamente no navegador ou utilize uma extensão como Live Server no Visual Studio Code.
+
+## 📝 Créditos
+
+- **Inspiração musical:** aron! — *Too Close For Running*.
+- **Imagens:** créditos pertencentes aos respectivos criadores das imagens utilizadas, encontradas no Pinterest.
+- **Composição visual:** organização e montagem dos elementos gráficos realizadas no Canva.
+
+Projeto desenvolvido para fins de estudo e prática em programação e desenvolvimento web.
 
 ## 📝Créditos
 **Direitos autorais das músicas**: aron! — Too Close For Running.
