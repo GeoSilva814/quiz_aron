@@ -14,7 +14,7 @@ Um projeto minimalista de uma fã do artista e foi desenvolvido como um exercíc
 ## 📸 Prévia do projeto
 
 ### Vizualização do Quiz
-![Prévia](images/screenshots/screenshot-home.png)
+![Prévia](images/Prévia.jpg)
 
 
 Acesse a versão publicada do projeto e experimente o quiz diretamente pelo navegador (hospedado no GitHub Pages)!
