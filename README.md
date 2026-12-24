@@ -24,7 +24,7 @@ Hospedado utilizando GitHub Pages.
 
 ## 📸 Prévia do projeto
 
-![Vizualização prévia do quiz](images/preview.jpg)
+![Vizualização prévia do quiz](images/Prévia.jpg)
 
 ## 🎬 Como funciona?
 
