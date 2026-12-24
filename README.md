@@ -4,6 +4,22 @@ Mini aplicação web interativa em HTML, CSS e JavaScript que responde à pergun
 
 Um projeto minimalista de uma fã do artista e foi desenvolvido como um exercício prático de estudos em programação básica.
 
+✨ Funcionalidades
+- Questionário interativo com 12 perguntas.
+- Sistema de pontuação para relacionar as respostas às músicas.
+- Exibição da música recomendada e de sua descrição.
+-Integração com player e links de plataformas de streaming.
+
+
+## 📸 Prévia do projeto
+
+### Vizualização do Quiz
+![Prévia](images/screenshots/screenshot-home.png)
+
+
+Acesse a versão publicada do projeto e experimente o quiz diretamente pelo navegador (hospedado no GitHub Pages)!
+Link: https://geosilva814.github.io/quiz_aron/
+
 
 ## 🎬Como Funciona?
 
@@ -33,14 +49,13 @@ Ao final das 12 respostas, o algoritmo percorre as pontuações acumuladas e sel
 **JavaScript (script.js)**: Concentra os dados das faixas e perguntas, a manipulação do DOM, o cálculo de pontuação e a navegação entre telas com lógica clara de fundamentos web.
 
 
-
-
 ## 🖥️Como Executar
-**1.** Clone ou baixe os arquivos do repositório.
+**Opção 1.:** Acesse o link do teste anexado na seção "Prévia do Projeto"
 
-**2** Abra o index.html diretamente no navegador ou utilize um servidor local (como a extensão Live Server no VS Code).
+**Opção 2:** Clone ou baixe os arquivos do repositório.
+Abra o index.html diretamente no navegador ou utilize um servidor local (como a extensão Live Server no VS Code).
 
 ## 📝Créditos
 **Direitos autorais das músicas**: aron! — Too Close For Running.
 
-**Imagens**: Pinterest e a montagem dump no Canva.
+**Direitos autorais das imagens**: Dos respectivos criadores no Pinterest e a montagem dump pessoal no Canva.
